@@ -247,6 +247,60 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
   z-index: 10;
 }
 
+/* Shown after the tree lights finish, until the user draws an ornament. */
+.decoration-pad {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 6;
+  width: 176px;
+  padding: 8px;
+  border: 1px solid #4a4a8a;
+  border-radius: 8px;
+  background: rgba(15, 15, 30, 0.94);
+}
+.decoration-pad p {
+  margin-bottom: 6px;
+  font-size: 12px;
+  line-height: 1.3;
+  text-align: center;
+  color: #ffe14a;
+}
+.decoration-pad canvas {
+  display: block;
+  width: 100%;
+  height: 140px;
+  background: #0a0a14;
+  border-radius: 4px;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+/* Shown after the elf is drawn, until a picture is chosen. */
+.elf-photo {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 6;
+  width: 176px;
+  padding: 8px;
+  border: 1px solid #4a4a8a;
+  border-radius: 8px;
+  background: rgba(15, 15, 30, 0.94);
+}
+.elf-photo p {
+  margin-bottom: 6px;
+  font-size: 12px;
+  line-height: 1.3;
+  text-align: center;
+  color: #ffe14a;
+}
+.elf-photo input[type="file"] {
+  width: 100%;
+  font-size: 11px;
+  color: #e8d8b0;
+}
+
 /* A centred square that fits the (possibly non-square) animation area. Give your
    <canvas> this class, so that drawings aren't stretched. */
 .canvas {
